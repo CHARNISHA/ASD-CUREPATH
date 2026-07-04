@@ -1,0 +1,16 @@
+{
+  "behavioral_input_dim": 15,
+  "mri_input_shape": [
+    224,
+    224,
+    3
+  ],
+  "eye_input_shape": [
+    30,
+    5
+  ],
+  "fused_input_dim": 128,
+  "dnn_emb": 32,
+  "cnn_emb": 64,
+  "lstm_emb": 32
+}
